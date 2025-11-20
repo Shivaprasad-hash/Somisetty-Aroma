@@ -1,0 +1,22 @@
+#carouselExampleControls .carousel-control-prev,
+#carouselExampleControls .carousel-control-next {
+    bottom: 10px;       /* pushes arrows down */
+    top: auto;          /* remove from top */
+    
+    width: auto;  
+    height: auto;
+}
+
+#carouselExampleControls .carousel-control-prev {
+    left: 80%;          /* position left arrow */
+    background-color: black;
+    padding:20px;
+    border-radius: 50%;
+}
+
+#carouselExampleControls .carousel-control-next {
+    right: 5%;         /* position right arrow */
+    background-color: black;
+    padding:20px;
+    border-radius: 50%;
+}
